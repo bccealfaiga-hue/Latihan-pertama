@@ -1,2 +1,2 @@
 # Latihan-pertama
-New
+New latihan
